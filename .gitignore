@@ -1,0 +1,10 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Heavy Model Binaries
+model/
+
+# System files
+.DS_Store
